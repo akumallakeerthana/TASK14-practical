@@ -9,3 +9,9 @@ GitHub is a platform used for collaboration and code sharing.
 
 ## Practical
 Creating repositories, branches, commits and pull requests.
+## Branch Activity
+
+Created a new branch named feature-task14.
+
+This branch is used to demonstrate
+collaborative development using GitHub.
